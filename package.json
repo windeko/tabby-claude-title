@@ -27,7 +27,7 @@
   "author": "Vladimir Traigel <vladimir@arbio.com>",
   "license": "MIT",
   "devDependencies": {
-    "@angular/common": "^9.1.9",
+    "@angular/common": "^20.3.25",
     "@angular/core": "^9.1.9",
     "@angular/forms": "^9.1.9",
     "@types/node": "^18.0.0",
